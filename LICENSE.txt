@@ -1124,6 +1124,8 @@ common_fibular_nerve_left = Common fibular nerve.l
 common_fibular_nerve_right = Common fibular nerve.r
 superficial_fibular_nerve_left = Dorsal digital branches of superficial fibular nerve.l+Intermediate dorsal cutaneous nerve of foot.l+Medial dorsal cutaneous nerve of foot.l+Superficial fibular nerve.l
 superficial_fibular_nerve_right = Dorsal digital branches of superficial fibular nerve.r+Intermediate dorsal cutaneous nerve of foot.r+Medial dorsal cutaneous nerve of foot.r+Superficial fibular nerve.r
+deep_fibular_nerve_left = Deep fibular nerve.l+Dorsal digital branches of deep fibular nerve.l+Muscular branches of deep fibular nerve.l
+deep_fibular_nerve_right = Deep fibular nerve.r+Dorsal digital branches of deep fibular nerve.r+Muscular branches of deep fibular nerve.r
 intercostal_nerves_left = Intercostal nerves.l
 intercostal_nerves_right = Intercostal nerves.r
 
@@ -1132,7 +1134,7 @@ https://creativecommons.org/licenses/by-sa/4.0/
 https://www.z-anatomy.com/ · https://github.com/LluisV/Z-Anatomy (клон PC-Version, Resources/Models/FBX/NervousSystem100.fbx и SkeletalSystem100.fbx)
 Основа на Z-Anatomy: BodyParts3D – The Database Center for Life Science – CC-BY-SA 2.1 Japan (атрибуцията, която Z-Anatomy иска).
 Лицензът CC BY-SA 4.0 (share-alike) важи само за тези три файла и за производни от тях. Останалата част от сайта – кодът, текстовете и другите модели – не е засегната.
-Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите на черепа, шията, гръдния кош, реберната дъга, поясните прешлени и таза, сливане на ганглиите със симпатиковия ствол, премахване на почти нулеви парченца от твърдата обвивка на гръбначния мозък, разтягане на края на ребрените хрущяли 8–10 до ребрата на сайта, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/za-extras.md
+Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите на черепа, шията, гръдния кош, реберната дъга, поясните прешлени и таза, сливане на ганглиите със симпатиковия ствол, премахване на почти нулеви парченца от твърдата обвивка на гръбначния мозък, разтягане на края на ребрените хрущяли 8–10 до ребрата на сайта, избутване на обвивките извън мозъка, гръбначния мозък и прешлените, преместване на опашната кост извън кръстцовата кост, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/za-extras.md
 falx_cerebri = Falx cerebri
 tentorium_cerebelli_left = Tentorium cerebelli.l
 tentorium_cerebelli_right = Tentorium cerebelli.r
