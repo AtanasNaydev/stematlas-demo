@@ -1079,3 +1079,50 @@ accessory_nerve_left = FJ3928
 accessory_nerve_right = FJ4025
 hypoglossal_nerve_left = FJ3941
 hypoglossal_nerve_right = FJ4027
+
+models/nerves-legs.glb · ОТДЕЛЕН ФАЙЛ С ДРУГ ЛИЦЕНЗ. Z-Anatomy – The open source atlas of anatomy – CC-BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International).
+https://creativecommons.org/licenses/by-sa/4.0/
+https://www.z-anatomy.com/ · https://github.com/LluisV/Z-Anatomy (клон PC-Version, Resources/Models/FBX/NervousSystem100.fbx; SkeletalSystem100.fbx – само за напасването)
+Основа на Z-Anatomy: BodyParts3D – The Database Center for Life Science – CC-BY-SA 2.1 Japan (атрибуцията, която Z-Anatomy иска).
+Лицензът CC BY-SA 4.0 (share-alike) важи само за този файл (nerves-legs.glb) и за производни от него. Останалата част от сайта – кодът, текстовете и другите модели – не е засегната.
+Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите на таза, бедрото, подбедрицата, стъпалото и гръдния кош, групиране на клоновете към нерва им, изрязване на частта от междуребрените нерви върху 1-ви и 2-ри междуребрен нерв, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/nerves-legs.md
+iliohypogastric_nerve_left = Iliohypogastric nerve.l
+iliohypogastric_nerve_right = Iliohypogastric nerve.r
+ilioinguinal_nerve_left = Ilio-inguinal nerve.l
+ilioinguinal_nerve_right = Ilio-inguinal nerve.r
+genitofemoral_nerve_left = Femoral branch of genitofemoral nerve.l+Genital branch of genitofemoral nerve.l+Genitofemoral nerve.l
+genitofemoral_nerve_right = Femoral branch of genitofemoral nerve.r+Genital branch of genitofemoral nerve.r+Genitofemoral nerve.r
+lateral_femoral_cutaneous_nerve_left = Lateral femoral cutaneous nerve.l
+lateral_femoral_cutaneous_nerve_right = Lateral femoral cutaneous nerve.r
+femoral_nerve_left = Anterior cutaneous branches of femoral nerve.l+Femoral nerve.l
+femoral_nerve_right = Anterior cutaneous branches of femoral nerve.r+Femoral nerve.r
+saphenous_nerve_left = Infrapatellar branch of saphenous nerve.l+Medial crural cutaneous branches of saphenous nerve.l+Saphenous nerve.l
+saphenous_nerve_right = Infrapatellar branch of saphenous nerve.r+Medial crural cutaneous branches of saphenous nerve.r+Saphenous nerve.r
+obturator_nerve_left = Anterior branch of obturator nerve.l+Obturator nerve.l+Posterior branch of obturator nerve.l
+obturator_nerve_right = Anterior branch of obturator nerve.r+Obturator nerve.r+Posterior branch of obturator nerve.r
+superior_gluteal_nerve_left = Superior gluteal nerve.l
+superior_gluteal_nerve_right = Superior gluteal nerve.r
+nerve_to_piriformis_left = Nerve to piriformis muscle.l
+nerve_to_piriformis_right = Nerve to piriformis muscle.r
+nerve_to_quadratus_femoris_left = Nerve to quadratus femoris muscle.l
+nerve_to_quadratus_femoris_right = Nerve to quadratus femoris muscle.r
+posterior_femoral_cutaneous_nerve_left = Anterior root of posterior femoral cutaneous nerve.l+Posterior femoral cutaneous nerve.l+Posterior root of posterior femoral cutaneous nerve.l
+posterior_femoral_cutaneous_nerve_right = Anterior root of posterior femoral cutaneous nerve.r+Posterior femoral cutaneous nerve.r+Posterior root of posterior femoral cutaneous nerve.r
+pudendal_nerve_left = Pudendal nerve.l
+pudendal_nerve_right = Pudendal nerve.r
+sciatic_nerve_left = Sciatic nerve.l
+sciatic_nerve_right = Sciatic nerve.r
+tibial_nerve_left = Tibial nerve.l
+tibial_nerve_right = Tibial nerve.r
+medial_plantar_nerve_left = Common plantar digital branches of medial plantar nerve.l+Medial plantar nerve.l+Proper plantar digital branches of medial plantar nerve.l
+medial_plantar_nerve_right = Common plantar digital branches of medial plantar nerve+Medial plantar nerve.r+Proper plantar digital branches of medial plantar nerve.r
+lateral_plantar_nerve_left = Common plantar digital branches of lateral plantar nerve.l+Lateral plantar nerve.l+Proper plantar digital branches of lateral plantar nerve.l
+lateral_plantar_nerve_right = Common plantar digital branches of lateral plantar nerve.r+Lateral plantar nerve.r+Proper plantar digital branches of lateral plantar nerve.r
+sural_nerve_left = Medial sural cutaneous nerve.l+Sural communicating branch of common fibular nerve.l+Sural nerve.l
+sural_nerve_right = Medial sural cutaneous nerve.r+Sural communicating branch of common fibular nerve.r+Sural nerve.r
+common_fibular_nerve_left = Common fibular nerve.l
+common_fibular_nerve_right = Common fibular nerve.r
+superficial_fibular_nerve_left = Dorsal digital branches of superficial fibular nerve.l+Intermediate dorsal cutaneous nerve of foot.l+Medial dorsal cutaneous nerve of foot.l+Superficial fibular nerve.l
+superficial_fibular_nerve_right = Dorsal digital branches of superficial fibular nerve.r+Intermediate dorsal cutaneous nerve of foot.r+Medial dorsal cutaneous nerve of foot.r+Superficial fibular nerve.r
+intercostal_nerves_left = Intercostal nerves.l
+intercostal_nerves_right = Intercostal nerves.r
