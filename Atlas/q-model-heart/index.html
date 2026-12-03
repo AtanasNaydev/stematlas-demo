@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Анатомия · Учебен 3D атлас</title>
+    <meta name="description" content="&#x418;&#x43D;&#x442;&#x435;&#x440;&#x430;&#x43A;&#x442;&#x438;&#x432;&#x435;&#x43D; 3D &#x430;&#x442;&#x43B;&#x430;&#x441; &#x43D;&#x430; &#x447;&#x43E;&#x432;&#x435;&#x448;&#x43A;&#x43E;&#x442;&#x43E; &#x442;&#x44F;&#x43B;&#x43E; &#x43D;&#x430; &#x431;&#x44A;&#x43B;&#x433;&#x430;&#x440;&#x441;&#x43A;&#x438;: &#x432;&#x44A;&#x440;&#x442;&#x435;&#x43D;&#x435; &#x438; &#x440;&#x430;&#x437;&#x433;&#x43B;&#x43E;&#x431;&#x44F;&#x432;&#x430;&#x43D;&#x435; &#x43D;&#x430; &#x43C;&#x43E;&#x434;&#x435;&#x43B;&#x438;, &#x443;&#x440;&#x43E;&#x446;&#x438;, &#x440;&#x435;&#x447;&#x43D;&#x438;&#x43A; &#x438; &#x442;&#x435;&#x441;&#x442;&#x43E;&#x432;&#x435;.">
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="/stematlas-demo/css/site.css">
+</head>
+<body><div style="background:#124454;color:#fff;padding:8px 16px;font-size:14px;text-align:center">Демо версия на StemAtlas. Тестовете се проверяват в браузъра; входът за администратори е изключен.</div>
+    <header><a class="brand" href="/stematlas-demo/">✳ Анатомия</a>
+        <nav><a href="/stematlas-demo/Atlas/">3D атлас</a><a href="/stematlas-demo/#systems">Системи</a><a href="/stematlas-demo/Learn/Tests/">Тестове</a><a href="/stematlas-demo/Learn/Glossary/">Речник и източници</a>
+        </nav>
+    </header>
+    <main><link rel="stylesheet" href="/stematlas-demo/css/atlas.css">
+<h1>Интерактивен атлас</h1>
+    <nav class="models" aria-label="3D модели">
+            <a href="/stematlas-demo/Atlas/?model=human-body">&#x427;&#x43E;&#x432;&#x435;&#x448;&#x43A;&#x43E; &#x442;&#x44F;&#x43B;&#x43E;</a>
+            <a href="/stematlas-demo/Atlas/q-model-heart/?model=heart" aria-current="page">&#x421;&#x44A;&#x440;&#x446;&#x435;</a>
+    </nav>
+<div id="atlas">
+<aside>
+    <label for="search">Търси в модела</label>
+    <input type="search" id="search" placeholder="Напр. мост, L2, gaster">
+    <h2>Системи</h2>
+    <p>Избери име за самостоятелен изглед. Комбинирай системи с отметките.</p>
+        <div class="system">
+            <input type="checkbox" value="4" aria-label="Покажи &#x41A;&#x440;&#x44A;&#x432;&#x43E;&#x43D;&#x43E;&#x441;&#x43D;&#x430; система">
+            <button data-system="4">&#x41A;&#x440;&#x44A;&#x432;&#x43E;&#x43D;&#x43E;&#x441;&#x43D;&#x430;</button>
+        </div>
+        <button class="detail" data-detail="23" data-name="&#x421;&#x44A;&#x440;&#x446;&#x435;" data-latin="Cor"
+                data-description="&#x41C;&#x443;&#x441;&#x43A;&#x443;&#x43B;&#x435;&#x43D; &#x43E;&#x440;&#x433;&#x430;&#x43D; &#x441; &#x434;&#x432;&#x435; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x44F; &#x438; &#x434;&#x432;&#x435; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x438;, &#x43A;&#x43E;&#x439;&#x442;&#x43E; &#x438;&#x437;&#x43F;&#x43E;&#x43C;&#x43F;&#x432;&#x430; &#x43A;&#x440;&#x44A;&#x432;.">Детайл · &#x421;&#x44A;&#x440;&#x446;&#x435;</button>
+    <h2 id="count">Структури</h2>
+    <div id="list">
+        <button data-node="ventricles" data-file="/stematlas-demo/heart.glb" data-color="#d9645f"
+                data-structure="29" data-system="4" data-parent="23"
+                data-name="&#x421;&#x442;&#x435;&#x43D;&#x438; &#x43D;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x438;&#x442;&#x435;" data-latin="" data-synonyms="&#x43C;&#x438;&#x43E;&#x43A;&#x430;&#x440;&#x434;, &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x438;"
+                data-location="&#x414;&#x43E;&#x43B;&#x43D;&#x430;&#x442;&#x430;, &#x43F;&#x43E;-&#x433;&#x43E;&#x43B;&#x44F;&#x43C;&#x430; &#x447;&#x430;&#x441;&#x442; &#x43D;&#x430; &#x441;&#x44A;&#x440;&#x446;&#x435;&#x442;&#x43E;." data-function="&#x421;&#x44A;&#x43A;&#x440;&#x430;&#x449;&#x430;&#x432;&#x430;&#x442; &#x441;&#x435; &#x438; &#x438;&#x437;&#x442;&#x43B;&#x430;&#x441;&#x43A;&#x432;&#x430;&#x442; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x43E;&#x442; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x438;&#x442;&#x435; &#x432; &#x430;&#x440;&#x442;&#x435;&#x440;&#x438;&#x438;&#x442;&#x435;."
+                data-description="&#x41C;&#x443;&#x441;&#x43A;&#x443;&#x43B;&#x43D;&#x430;&#x442;&#x430; &#x441;&#x442;&#x435;&#x43D;&#x430; (&#x43C;&#x438;&#x43E;&#x43A;&#x430;&#x440;&#x434;) &#x43D;&#x430; &#x43B;&#x44F;&#x432;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430; &#x435; &#x43F;&#x43E;-&#x434;&#x435;&#x431;&#x435;&#x43B;&#x430; &#x43E;&#x442; &#x442;&#x430;&#x437;&#x438; &#x43D;&#x430; &#x434;&#x44F;&#x441;&#x43D;&#x430;&#x442;&#x430;, &#x437;&#x430;&#x449;&#x43E;&#x442;&#x43E; &#x438;&#x437;&#x43F;&#x43E;&#x43C;&#x43F;&#x432;&#x430; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x43A;&#x44A;&#x43C; &#x446;&#x44F;&#x43B;&#x43E;&#x442;&#x43E; &#x442;&#x44F;&#x43B;&#x43E;.">&#x421;&#x442;&#x435;&#x43D;&#x438; &#x43D;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x438;&#x442;&#x435;</button>
+        <button data-node="right_atrium" data-file="/stematlas-demo/heart.glb" data-color="#7aa6d8"
+                data-structure="30" data-system="4" data-parent="23"
+                data-name="&#x414;&#x44F;&#x441;&#x43D;&#x43E; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x435;" data-latin="Atrium dextrum" data-synonyms=""
+                data-location="&#x413;&#x43E;&#x440;&#x43D;&#x430;&#x442;&#x430; &#x434;&#x44F;&#x441;&#x43D;&#x430; &#x447;&#x430;&#x441;&#x442; &#x43D;&#x430; &#x441;&#x44A;&#x440;&#x446;&#x435;&#x442;&#x43E;." data-function="&#x41F;&#x440;&#x438;&#x435;&#x43C;&#x430; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x43E;&#x442; &#x433;&#x43E;&#x440;&#x43D;&#x430;&#x442;&#x430; &#x438; &#x434;&#x43E;&#x43B;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x443;&#x445;&#x430; &#x432;&#x435;&#x43D;&#x430;."
+                data-description="&#x41E;&#x442; &#x43D;&#x435;&#x433;&#x43E; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x43F;&#x440;&#x435;&#x43C;&#x438;&#x43D;&#x430;&#x432;&#x430; &#x43F;&#x440;&#x435;&#x437; &#x442;&#x440;&#x438;&#x43A;&#x443;&#x441;&#x43F;&#x438;&#x434;&#x430;&#x43B;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x43B;&#x430;&#x43F;&#x430; &#x432; &#x434;&#x44F;&#x441;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;.">&#x414;&#x44F;&#x441;&#x43D;&#x43E; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x435;</button>
+        <button data-node="left_atrium" data-file="/stematlas-demo/heart.glb" data-color="#e8838a"
+                data-structure="31" data-system="4" data-parent="23"
+                data-name="&#x41B;&#x44F;&#x432;&#x43E; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x435;" data-latin="Atrium sinistrum" data-synonyms=""
+                data-location="&#x413;&#x43E;&#x440;&#x43D;&#x430;&#x442;&#x430; &#x437;&#x430;&#x434;&#x43D;&#x430; &#x43B;&#x44F;&#x432;&#x430; &#x447;&#x430;&#x441;&#x442; &#x43D;&#x430; &#x441;&#x44A;&#x440;&#x446;&#x435;&#x442;&#x43E;." data-function="&#x41F;&#x440;&#x438;&#x435;&#x43C;&#x430; &#x431;&#x43E;&#x433;&#x430;&#x442;&#x430;&#x442;&#x430; &#x43D;&#x430; &#x43A;&#x438;&#x441;&#x43B;&#x43E;&#x440;&#x43E;&#x434; &#x43A;&#x440;&#x44A;&#x432; &#x43E;&#x442; &#x431;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x43D;&#x438;&#x442;&#x435; &#x432;&#x435;&#x43D;&#x438;."
+                data-description="&#x41E;&#x442; &#x43D;&#x435;&#x433;&#x43E; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x43F;&#x440;&#x435;&#x43C;&#x438;&#x43D;&#x430;&#x432;&#x430; &#x43F;&#x440;&#x435;&#x437; &#x43C;&#x438;&#x442;&#x440;&#x430;&#x43B;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x43B;&#x430;&#x43F;&#x430; &#x432; &#x43B;&#x44F;&#x432;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;.">&#x41B;&#x44F;&#x432;&#x43E; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x435;</button>
+        <button data-node="right_ventricle_cavity" data-file="/stematlas-demo/heart.glb" data-color="#9ec1e8"
+                data-structure="32" data-system="4" data-parent="23"
+                data-name="&#x41A;&#x443;&#x445;&#x438;&#x43D;&#x430; &#x43D;&#x430; &#x434;&#x44F;&#x441;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;" data-latin="" data-synonyms=""
+                data-location="&#x412;&#x44A;&#x442;&#x440;&#x435; &#x432; &#x434;&#x44F;&#x441;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;." data-function="&#x421;&#x44A;&#x431;&#x438;&#x440;&#x430; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430;, &#x43A;&#x43E;&#x44F;&#x442;&#x43E; &#x434;&#x44F;&#x441;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430; &#x438;&#x437;&#x43F;&#x43E;&#x43C;&#x43F;&#x432;&#x430; &#x43A;&#x44A;&#x43C; &#x431;&#x435;&#x43B;&#x438;&#x442;&#x435; &#x434;&#x440;&#x43E;&#x431;&#x43E;&#x432;&#x435;."
+                data-description="&#x412; &#x43C;&#x43E;&#x434;&#x435;&#x43B;&#x430; &#x43A;&#x443;&#x445;&#x438;&#x43D;&#x430;&#x442;&#x430; &#x435; &#x43F;&#x43E;&#x43A;&#x430;&#x437;&#x430;&#x43D;&#x430; &#x43A;&#x430;&#x442;&#x43E; &#x43E;&#x442;&#x434;&#x435;&#x43B;&#x43D;&#x43E; &#x442;&#x44F;&#x43B;&#x43E; &#x2013; &#x43E;&#x431;&#x435;&#x43C;&#x44A;&#x442;, &#x43A;&#x43E;&#x439;&#x442;&#x43E; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x437;&#x430;&#x435;&#x43C;&#x430; &#x432; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;&#x442;&#x430;.">&#x41A;&#x443;&#x445;&#x438;&#x43D;&#x430; &#x43D;&#x430; &#x434;&#x44F;&#x441;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;</button>
+        <button data-node="left_ventricle_cavity" data-file="/stematlas-demo/heart.glb" data-color="#f2a7ab"
+                data-structure="33" data-system="4" data-parent="23"
+                data-name="&#x41A;&#x443;&#x445;&#x438;&#x43D;&#x430; &#x43D;&#x430; &#x43B;&#x44F;&#x432;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;" data-latin="" data-synonyms=""
+                data-location="&#x412;&#x44A;&#x442;&#x440;&#x435; &#x432; &#x43B;&#x44F;&#x432;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;." data-function="&#x421;&#x44A;&#x431;&#x438;&#x440;&#x430; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430;, &#x43A;&#x43E;&#x44F;&#x442;&#x43E; &#x43B;&#x44F;&#x432;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430; &#x438;&#x437;&#x43F;&#x43E;&#x43C;&#x43F;&#x432;&#x430; &#x43A;&#x44A;&#x43C; &#x430;&#x43E;&#x440;&#x442;&#x430;&#x442;&#x430;."
+                data-description="&#x412; &#x43C;&#x43E;&#x434;&#x435;&#x43B;&#x430; &#x43A;&#x443;&#x445;&#x438;&#x43D;&#x430;&#x442;&#x430; &#x435; &#x43F;&#x43E;&#x43A;&#x430;&#x437;&#x430;&#x43D;&#x430; &#x43A;&#x430;&#x442;&#x43E; &#x43E;&#x442;&#x434;&#x435;&#x43B;&#x43D;&#x43E; &#x442;&#x44F;&#x43B;&#x43E; &#x2013; &#x43E;&#x431;&#x435;&#x43C;&#x44A;&#x442;, &#x43A;&#x43E;&#x439;&#x442;&#x43E; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x437;&#x430;&#x435;&#x43C;&#x430; &#x432; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;&#x442;&#x430;.">&#x41A;&#x443;&#x445;&#x438;&#x43D;&#x430; &#x43D;&#x430; &#x43B;&#x44F;&#x432;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;</button>
+        <button data-node="tricuspid_valve" data-file="/stematlas-demo/heart.glb" data-color="#f5d76e"
+                data-structure="34" data-system="4" data-parent="23"
+                data-name="&#x422;&#x440;&#x438;&#x43A;&#x443;&#x441;&#x43F;&#x438;&#x434;&#x430;&#x43B;&#x43D;&#x430; &#x43A;&#x43B;&#x430;&#x43F;&#x430;" data-latin="Valva tricuspidalis" data-synonyms="&#x442;&#x440;&#x438;&#x432;&#x44A;&#x440;&#x445;&#x430; &#x43A;&#x43B;&#x430;&#x43F;&#x430;"
+                data-location="&#x41C;&#x435;&#x436;&#x434;&#x443; &#x434;&#x44F;&#x441;&#x43D;&#x43E;&#x442;&#x43E; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x435; &#x438; &#x434;&#x44F;&#x441;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;." data-function="&#x41F;&#x440;&#x43E;&#x43F;&#x443;&#x441;&#x43A;&#x430; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x43E;&#x442; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x435;&#x442;&#x43E; &#x43A;&#x44A;&#x43C; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;&#x442;&#x430; &#x438; &#x43D;&#x435; &#x44F; &#x432;&#x440;&#x44A;&#x449;&#x430; &#x43E;&#x431;&#x440;&#x430;&#x442;&#x43D;&#x43E;."
+                data-description="&#x418;&#x43C;&#x430; &#x442;&#x440;&#x438; &#x43F;&#x43B;&#x430;&#x442;&#x43D;&#x430;.">&#x422;&#x440;&#x438;&#x43A;&#x443;&#x441;&#x43F;&#x438;&#x434;&#x430;&#x43B;&#x43D;&#x430; &#x43A;&#x43B;&#x430;&#x43F;&#x430;</button>
+        <button data-node="mitral_valve" data-file="/stematlas-demo/heart.glb" data-color="#f0b85a"
+                data-structure="35" data-system="4" data-parent="23"
+                data-name="&#x41C;&#x438;&#x442;&#x440;&#x430;&#x43B;&#x43D;&#x430; &#x43A;&#x43B;&#x430;&#x43F;&#x430;" data-latin="Valva mitralis" data-synonyms="&#x434;&#x432;&#x443;&#x432;&#x44A;&#x440;&#x445;&#x430; &#x43A;&#x43B;&#x430;&#x43F;&#x430;"
+                data-location="&#x41C;&#x435;&#x436;&#x434;&#x443; &#x43B;&#x44F;&#x432;&#x43E;&#x442;&#x43E; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x435; &#x438; &#x43B;&#x44F;&#x432;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;." data-function="&#x41F;&#x440;&#x43E;&#x43F;&#x443;&#x441;&#x43A;&#x430; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x43E;&#x442; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x435;&#x442;&#x43E; &#x43A;&#x44A;&#x43C; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;&#x442;&#x430; &#x438; &#x43D;&#x435; &#x44F; &#x432;&#x440;&#x44A;&#x449;&#x430; &#x43E;&#x431;&#x440;&#x430;&#x442;&#x43D;&#x43E;."
+                data-description="&#x418;&#x43C;&#x430; &#x434;&#x432;&#x435; &#x43F;&#x43B;&#x430;&#x442;&#x43D;&#x430;.">&#x41C;&#x438;&#x442;&#x440;&#x430;&#x43B;&#x43D;&#x430; &#x43A;&#x43B;&#x430;&#x43F;&#x430;</button>
+        <button data-node="pulmonary_valve" data-file="/stematlas-demo/heart.glb" data-color="#b5e48c"
+                data-structure="36" data-system="4" data-parent="23"
+                data-name="&#x41A;&#x43B;&#x430;&#x43F;&#x430; &#x43D;&#x430; &#x431;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x43D;&#x438;&#x44F; &#x441;&#x442;&#x432;&#x43E;&#x43B;" data-latin="Valva trunci pulmonalis" data-synonyms="&#x43F;&#x443;&#x43B;&#x43C;&#x43E;&#x43D;&#x430;&#x43B;&#x43D;&#x430; &#x43A;&#x43B;&#x430;&#x43F;&#x430;"
+                data-location="&#x41D;&#x430; &#x438;&#x437;&#x445;&#x43E;&#x434;&#x430; &#x43E;&#x442; &#x434;&#x44F;&#x441;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430; &#x43A;&#x44A;&#x43C; &#x431;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x43D;&#x438;&#x44F; &#x441;&#x442;&#x432;&#x43E;&#x43B;." data-function="&#x41D;&#x435; &#x43F;&#x43E;&#x437;&#x432;&#x43E;&#x43B;&#x44F;&#x432;&#x430; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x434;&#x430; &#x441;&#x435; &#x432;&#x44A;&#x440;&#x43D;&#x435; &#x43E;&#x442; &#x431;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x43D;&#x438;&#x44F; &#x441;&#x442;&#x432;&#x43E;&#x43B; &#x432; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;&#x442;&#x430;."
+                data-description="&#x418;&#x43C;&#x430; &#x442;&#x440;&#x438; &#x43F;&#x43E;&#x43B;&#x443;&#x43B;&#x443;&#x43D;&#x43D;&#x438; &#x43F;&#x43B;&#x430;&#x442;&#x43D;&#x430;.">&#x41A;&#x43B;&#x430;&#x43F;&#x430; &#x43D;&#x430; &#x431;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x43D;&#x438;&#x44F; &#x441;&#x442;&#x432;&#x43E;&#x43B;</button>
+        <button data-node="aortic_valve" data-file="/stematlas-demo/heart.glb" data-color="#8fd694"
+                data-structure="37" data-system="4" data-parent="23"
+                data-name="&#x410;&#x43E;&#x440;&#x442;&#x43D;&#x430; &#x43A;&#x43B;&#x430;&#x43F;&#x430;" data-latin="Valva aortae" data-synonyms=""
+                data-location="&#x41D;&#x430; &#x438;&#x437;&#x445;&#x43E;&#x434;&#x430; &#x43E;&#x442; &#x43B;&#x44F;&#x432;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430; &#x43A;&#x44A;&#x43C; &#x430;&#x43E;&#x440;&#x442;&#x430;&#x442;&#x430;." data-function="&#x41D;&#x435; &#x43F;&#x43E;&#x437;&#x432;&#x43E;&#x43B;&#x44F;&#x432;&#x430; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x434;&#x430; &#x441;&#x435; &#x432;&#x44A;&#x440;&#x43D;&#x435; &#x43E;&#x442; &#x430;&#x43E;&#x440;&#x442;&#x430;&#x442;&#x430; &#x432; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;&#x442;&#x430;."
+                data-description="&#x418;&#x43C;&#x430; &#x442;&#x440;&#x438; &#x43F;&#x43E;&#x43B;&#x443;&#x43B;&#x443;&#x43D;&#x43D;&#x438; &#x43F;&#x43B;&#x430;&#x442;&#x43D;&#x430;.">&#x410;&#x43E;&#x440;&#x442;&#x43D;&#x430; &#x43A;&#x43B;&#x430;&#x43F;&#x430;</button>
+        <button data-node="papillary_muscles" data-file="/stematlas-demo/heart.glb" data-color="#c39bd3"
+                data-structure="38" data-system="4" data-parent="23"
+                data-name="&#x41F;&#x430;&#x43F;&#x438;&#x43B;&#x430;&#x440;&#x43D;&#x438; &#x43C;&#x443;&#x441;&#x43A;&#x443;&#x43B;&#x438;" data-latin="Musculi papillares" data-synonyms=""
+                data-location="&#x41F;&#x43E; &#x432;&#x44A;&#x442;&#x440;&#x435;&#x448;&#x43D;&#x438;&#x442;&#x435; &#x441;&#x442;&#x435;&#x43D;&#x438; &#x43D;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x438;&#x442;&#x435;." data-function="&#x427;&#x440;&#x435;&#x437; &#x441;&#x443;&#x445;&#x43E;&#x436;&#x438;&#x43B;&#x43D;&#x438; &#x43D;&#x438;&#x448;&#x43A;&#x438; &#x43E;&#x43F;&#x44A;&#x432;&#x430;&#x442; &#x43F;&#x43B;&#x430;&#x442;&#x43D;&#x430;&#x442;&#x430; &#x43D;&#x430; &#x43A;&#x43B;&#x430;&#x43F;&#x438;&#x442;&#x435; &#x43C;&#x435;&#x436;&#x434;&#x443; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x44F;&#x442;&#x430; &#x438; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x438;&#x442;&#x435; &#x438; &#x43D;&#x435; &#x438;&#x43C; &#x43F;&#x43E;&#x437;&#x432;&#x43E;&#x43B;&#x44F;&#x432;&#x430;&#x442; &#x434;&#x430; &#x441;&#x435; &#x43E;&#x431;&#x44A;&#x440;&#x43D;&#x430;&#x442; &#x43A;&#x44A;&#x43C; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x44F;&#x442;&#x430;."
+                data-description="&#x412; &#x43C;&#x43E;&#x434;&#x435;&#x43B;&#x430; &#x441;&#x430; &#x43F;&#x43E;&#x43A;&#x430;&#x437;&#x430;&#x43D;&#x438; &#x43F;&#x430;&#x43F;&#x438;&#x43B;&#x430;&#x440;&#x43D;&#x438;&#x442;&#x435; &#x43C;&#x443;&#x441;&#x43A;&#x443;&#x43B;&#x438; &#x43D;&#x430; &#x43B;&#x44F;&#x432;&#x430;&#x442;&#x430; &#x438; &#x434;&#x44F;&#x441;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;.">&#x41F;&#x430;&#x43F;&#x438;&#x43B;&#x430;&#x440;&#x43D;&#x438; &#x43C;&#x443;&#x441;&#x43A;&#x443;&#x43B;&#x438;</button>
+        <button data-node="aorta" data-file="/stematlas-demo/heart.glb" data-color="#e74c3c"
+                data-structure="39" data-system="4" data-parent="23"
+                data-name="&#x410;&#x43E;&#x440;&#x442;&#x430;" data-latin="Aorta" data-synonyms=""
+                data-location="&#x418;&#x437;&#x43B;&#x438;&#x437;&#x430; &#x43E;&#x442; &#x43B;&#x44F;&#x432;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;, &#x438;&#x437;&#x432;&#x438;&#x432;&#x430; &#x441;&#x435; &#x432; &#x434;&#x44A;&#x433;&#x430; &#x43D;&#x430;&#x434; &#x441;&#x44A;&#x440;&#x446;&#x435;&#x442;&#x43E; &#x438; &#x441;&#x43B;&#x438;&#x437;&#x430; &#x43D;&#x430;&#x434;&#x43E;&#x43B;&#x443;." data-function="&#x41E;&#x442;&#x432;&#x435;&#x436;&#x434;&#x430; &#x431;&#x43E;&#x433;&#x430;&#x442;&#x430;&#x442;&#x430; &#x43D;&#x430; &#x43A;&#x438;&#x441;&#x43B;&#x43E;&#x440;&#x43E;&#x434; &#x43A;&#x440;&#x44A;&#x432; &#x43E;&#x442; &#x43B;&#x44F;&#x432;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430; &#x43A;&#x44A;&#x43C; &#x442;&#x44F;&#x43B;&#x43E;&#x442;&#x43E;."
+                data-description="&#x41D;&#x430;&#x439;-&#x433;&#x43E;&#x43B;&#x44F;&#x43C;&#x430;&#x442;&#x430; &#x430;&#x440;&#x442;&#x435;&#x440;&#x438;&#x44F; &#x432; &#x442;&#x44F;&#x43B;&#x43E;&#x442;&#x43E;. &#x412; &#x43C;&#x43E;&#x434;&#x435;&#x43B;&#x430; &#x441;&#x430; &#x43F;&#x43E;&#x43A;&#x430;&#x437;&#x430;&#x43D;&#x438; &#x432;&#x44A;&#x437;&#x445;&#x43E;&#x434;&#x44F;&#x449;&#x430;&#x442;&#x430; &#x447;&#x430;&#x441;&#x442;, &#x434;&#x44A;&#x433;&#x430;&#x442;&#x430; &#x438; &#x43D;&#x430;&#x447;&#x430;&#x43B;&#x43E;&#x442;&#x43E; &#x43D;&#x430; &#x43D;&#x438;&#x437;&#x445;&#x43E;&#x434;&#x44F;&#x449;&#x430;&#x442;&#x430; &#x447;&#x430;&#x441;&#x442;.">&#x410;&#x43E;&#x440;&#x442;&#x430;</button>
+        <button data-node="pulmonary_trunk" data-file="/stematlas-demo/heart.glb" data-color="#5b8dd6"
+                data-structure="40" data-system="4" data-parent="23"
+                data-name="&#x411;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x435;&#x43D; &#x441;&#x442;&#x432;&#x43E;&#x43B;" data-latin="Truncus pulmonalis" data-synonyms=""
+                data-location="&#x418;&#x437;&#x43B;&#x438;&#x437;&#x430; &#x43E;&#x442; &#x434;&#x44F;&#x441;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x430;." data-function="&#x41E;&#x442;&#x432;&#x435;&#x436;&#x434;&#x430; &#x431;&#x435;&#x434;&#x43D;&#x430;&#x442;&#x430; &#x43D;&#x430; &#x43A;&#x438;&#x441;&#x43B;&#x43E;&#x440;&#x43E;&#x434; &#x43A;&#x440;&#x44A;&#x432; &#x43A;&#x44A;&#x43C; &#x431;&#x435;&#x43B;&#x438;&#x442;&#x435; &#x434;&#x440;&#x43E;&#x431;&#x43E;&#x432;&#x435;."
+                data-description="&#x420;&#x430;&#x437;&#x434;&#x435;&#x43B;&#x44F; &#x441;&#x435; &#x43D;&#x430; &#x434;&#x44F;&#x441;&#x43D;&#x430; &#x438; &#x43B;&#x44F;&#x432;&#x430; &#x431;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x43D;&#x430; &#x430;&#x440;&#x442;&#x435;&#x440;&#x438;&#x44F;.">&#x411;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x435;&#x43D; &#x441;&#x442;&#x432;&#x43E;&#x43B;</button>
+        <button data-node="pulmonary_arteries" data-file="/stematlas-demo/heart.glb" data-color="#7fa8e6"
+                data-structure="41" data-system="4" data-parent="23"
+                data-name="&#x411;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x43D;&#x438; &#x430;&#x440;&#x442;&#x435;&#x440;&#x438;&#x438;" data-latin="Arteriae pulmonales" data-synonyms=""
+                data-location="&#x41F;&#x440;&#x43E;&#x434;&#x44A;&#x43B;&#x436;&#x435;&#x43D;&#x438;&#x435; &#x43D;&#x430; &#x431;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x43D;&#x438;&#x44F; &#x441;&#x442;&#x432;&#x43E;&#x43B; &#x43A;&#x44A;&#x43C; &#x434;&#x432;&#x430;&#x442;&#x430; &#x431;&#x435;&#x43B;&#x438; &#x434;&#x440;&#x43E;&#x431;&#x430;." data-function="&#x41E;&#x442;&#x432;&#x435;&#x436;&#x434;&#x430;&#x442; &#x431;&#x435;&#x434;&#x43D;&#x430;&#x442;&#x430; &#x43D;&#x430; &#x43A;&#x438;&#x441;&#x43B;&#x43E;&#x440;&#x43E;&#x434; &#x43A;&#x440;&#x44A;&#x432; &#x43A;&#x44A;&#x43C; &#x431;&#x435;&#x43B;&#x438;&#x442;&#x435; &#x434;&#x440;&#x43E;&#x431;&#x43E;&#x432;&#x435;."
+                data-description="&#x41D;&#x430;&#x440;&#x438;&#x447;&#x430;&#x442; &#x441;&#x435; &#x430;&#x440;&#x442;&#x435;&#x440;&#x438;&#x438;, &#x437;&#x430;&#x449;&#x43E;&#x442;&#x43E; &#x43E;&#x442;&#x432;&#x435;&#x436;&#x434;&#x430;&#x442; &#x43A;&#x440;&#x44A;&#x432; &#x43E;&#x442; &#x441;&#x44A;&#x440;&#x446;&#x435;&#x442;&#x43E;, &#x43C;&#x430;&#x43A;&#x430;&#x440; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x432; &#x442;&#x44F;&#x445; &#x434;&#x430; &#x435; &#x431;&#x435;&#x434;&#x43D;&#x430; &#x43D;&#x430; &#x43A;&#x438;&#x441;&#x43B;&#x43E;&#x440;&#x43E;&#x434;.">&#x411;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x43D;&#x438; &#x430;&#x440;&#x442;&#x435;&#x440;&#x438;&#x438;</button>
+        <button data-node="superior_vena_cava" data-file="/stematlas-demo/heart.glb" data-color="#3d6fb6"
+                data-structure="42" data-system="4" data-parent="23"
+                data-name="&#x413;&#x43E;&#x440;&#x43D;&#x430; &#x43A;&#x443;&#x445;&#x430; &#x432;&#x435;&#x43D;&#x430;" data-latin="Vena cava superior" data-synonyms=""
+                data-location="&#x412;&#x43B;&#x438;&#x432;&#x430; &#x441;&#x435; &#x43E;&#x442;&#x433;&#x43E;&#x440;&#x435; &#x432; &#x434;&#x44F;&#x441;&#x43D;&#x43E;&#x442;&#x43E; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x435;." data-function="&#x412;&#x440;&#x44A;&#x449;&#x430; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x43E;&#x442; &#x433;&#x43B;&#x430;&#x432;&#x430;&#x442;&#x430;, &#x448;&#x438;&#x44F;&#x442;&#x430;, &#x440;&#x44A;&#x446;&#x435;&#x442;&#x435; &#x438; &#x433;&#x43E;&#x440;&#x43D;&#x430;&#x442;&#x430; &#x447;&#x430;&#x441;&#x442; &#x43D;&#x430; &#x442;&#x44F;&#x43B;&#x43E;&#x442;&#x43E;."
+                data-description="&#x413;&#x43E;&#x43B;&#x44F;&#x43C;&#x430; &#x432;&#x435;&#x43D;&#x430; &#x431;&#x435;&#x437; &#x43A;&#x43B;&#x430;&#x43F;&#x430; &#x43D;&#x430; &#x43C;&#x44F;&#x441;&#x442;&#x43E;&#x442;&#x43E;, &#x43A;&#x44A;&#x434;&#x435;&#x442;&#x43E; &#x441;&#x435; &#x432;&#x43B;&#x438;&#x432;&#x430; &#x432; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x435;&#x442;&#x43E;.">&#x413;&#x43E;&#x440;&#x43D;&#x430; &#x43A;&#x443;&#x445;&#x430; &#x432;&#x435;&#x43D;&#x430;</button>
+        <button data-node="inferior_vena_cava" data-file="/stematlas-demo/heart.glb" data-color="#2f5d9e"
+                data-structure="43" data-system="4" data-parent="23"
+                data-name="&#x414;&#x43E;&#x43B;&#x43D;&#x430; &#x43A;&#x443;&#x445;&#x430; &#x432;&#x435;&#x43D;&#x430;" data-latin="Vena cava inferior" data-synonyms=""
+                data-location="&#x412;&#x43B;&#x438;&#x432;&#x430; &#x441;&#x435; &#x43E;&#x442;&#x434;&#x43E;&#x43B;&#x443; &#x432; &#x434;&#x44F;&#x441;&#x43D;&#x43E;&#x442;&#x43E; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x435;." data-function="&#x412;&#x440;&#x44A;&#x449;&#x430; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x43E;&#x442; &#x434;&#x43E;&#x43B;&#x43D;&#x430;&#x442;&#x430; &#x447;&#x430;&#x441;&#x442; &#x43D;&#x430; &#x442;&#x44F;&#x43B;&#x43E;&#x442;&#x43E;."
+                data-description="&#x41D;&#x430;&#x439;-&#x433;&#x43E;&#x43B;&#x44F;&#x43C;&#x430;&#x442;&#x430; &#x432;&#x435;&#x43D;&#x430; &#x432; &#x442;&#x44F;&#x43B;&#x43E;&#x442;&#x43E;. &#x412; &#x43C;&#x43E;&#x434;&#x435;&#x43B;&#x430; &#x435; &#x43F;&#x43E;&#x43A;&#x430;&#x437;&#x430;&#x43D;&#x43E; &#x441;&#x430;&#x43C;&#x43E; &#x43D;&#x430;&#x447;&#x430;&#x43B;&#x43E;&#x442;&#x43E; &#x45D; &#x434;&#x43E; &#x441;&#x44A;&#x440;&#x446;&#x435;&#x442;&#x43E;.">&#x414;&#x43E;&#x43B;&#x43D;&#x430; &#x43A;&#x443;&#x445;&#x430; &#x432;&#x435;&#x43D;&#x430;</button>
+        <button data-node="pulmonary_veins" data-file="/stematlas-demo/heart.glb" data-color="#ee8f97"
+                data-structure="44" data-system="4" data-parent="23"
+                data-name="&#x411;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x43D;&#x438; &#x432;&#x435;&#x43D;&#x438;" data-latin="Venae pulmonales" data-synonyms=""
+                data-location="&#x412;&#x43B;&#x438;&#x432;&#x430;&#x442; &#x441;&#x435; &#x432; &#x43B;&#x44F;&#x432;&#x43E;&#x442;&#x43E; &#x43F;&#x440;&#x435;&#x434;&#x441;&#x44A;&#x440;&#x434;&#x438;&#x435;." data-function="&#x412;&#x440;&#x44A;&#x449;&#x430;&#x442; &#x431;&#x43E;&#x433;&#x430;&#x442;&#x430;&#x442;&#x430; &#x43D;&#x430; &#x43A;&#x438;&#x441;&#x43B;&#x43E;&#x440;&#x43E;&#x434; &#x43A;&#x440;&#x44A;&#x432; &#x43E;&#x442; &#x431;&#x435;&#x43B;&#x438;&#x442;&#x435; &#x434;&#x440;&#x43E;&#x431;&#x43E;&#x432;&#x435;."
+                data-description="&#x41D;&#x430;&#x440;&#x438;&#x447;&#x430;&#x442; &#x441;&#x435; &#x432;&#x435;&#x43D;&#x438;, &#x437;&#x430;&#x449;&#x43E;&#x442;&#x43E; &#x432;&#x440;&#x44A;&#x449;&#x430;&#x442; &#x43A;&#x440;&#x44A;&#x432; &#x43A;&#x44A;&#x43C; &#x441;&#x44A;&#x440;&#x446;&#x435;&#x442;&#x43E;, &#x43C;&#x430;&#x43A;&#x430;&#x440; &#x43A;&#x440;&#x44A;&#x432;&#x442;&#x430; &#x432; &#x442;&#x44F;&#x445; &#x434;&#x430; &#x435; &#x431;&#x43E;&#x433;&#x430;&#x442;&#x430; &#x43D;&#x430; &#x43A;&#x438;&#x441;&#x43B;&#x43E;&#x440;&#x43E;&#x434;.">&#x411;&#x435;&#x43B;&#x43E;&#x434;&#x440;&#x43E;&#x431;&#x43D;&#x438; &#x432;&#x435;&#x43D;&#x438;</button>
+    </div>
+</aside>
+<article>
+    <div class="tools">
+        <button id="front">Отпред</button><button id="side">Отстрани</button>
+        <button id="back">Отзад</button><button id="reset">↺ Възстанови изгледа</button>
+    </div>
+    <div id="stage" data-model="/stematlas-demo/heart.glb"><span id="status" role="status">Зареждане на модела…</span></div>
+    <div class="tools">
+        <label for="distance">Раздалечаване</label><input id="distance" type="range" value="0" min="0" max="100">
+        <output id="percent">0%</output>
+        <button id="spread">Разглоби</button><button id="join">Сглоби</button>
+    </div>
+    <p id="hint"></p>
+</article>
+<aside>
+    <small>УЧЕБНА КАРТА</small>
+    <div aria-live="polite">
+        <h2 id="name"></h2><i id="latin" lang="la"></i>
+        <div id="facts">
+            <h3>Местоположение</h3><p id="location"></p>
+            <h3>Функция</h3><p id="function"></p>
+        </div>
+        <p id="description"></p>
+    </div>
+    <button id="solo" disabled>Изолирай</button>
+    <hr>
+    <p>Влачи за въртене. Приближавай с колелцето и премествай с десния бутон. На телефон използвай два пръста за приближаване и преместване.</p>
+    <p>&#x41C;&#x43E;&#x434;&#x435;&#x43B; &#x43E;&#x442; BodyParts3D. &#x410;&#x43E;&#x440;&#x442;&#x430;&#x442;&#x430; &#x438; &#x434;&#x43E;&#x43B;&#x43D;&#x430;&#x442;&#x430; &#x43A;&#x443;&#x445;&#x430; &#x432;&#x435;&#x43D;&#x430; &#x441;&#x430; &#x43E;&#x442;&#x440;&#x44F;&#x437;&#x430;&#x43D;&#x438; &#x43F;&#x43E;&#x434; &#x441;&#x44A;&#x440;&#x446;&#x435;&#x442;&#x43E;. &#x41A;&#x443;&#x445;&#x438;&#x43D;&#x438;&#x442;&#x435; &#x43D;&#x430; &#x43A;&#x430;&#x43C;&#x435;&#x440;&#x438;&#x442;&#x435; &#x441;&#x430; &#x43F;&#x43E;&#x43A;&#x430;&#x437;&#x430;&#x43D;&#x438; &#x43A;&#x430;&#x442;&#x43E; &#x43E;&#x442;&#x434;&#x435;&#x43B;&#x43D;&#x438; &#x442;&#x435;&#x43B;&#x430;.</p>
+</aside>
+</div>
+<script type="importmap">{"imports":{"three":"/stematlas-demo/vendor/three.module.min.js"}}</script>
+<script type="module" src="/stematlas-demo/atlas.js"></script>
+</main>
+    <footer>
+        <strong>Източници</strong>
+        <a href="/stematlas-demo/LICENSE.txt">BodyParts3D · CC BY 4.0</a>
+        <a href="/stematlas-demo/LICENSE.txt">HuBMAP (черен дроб, бели дробове) · CC BY 4.0</a>
+        <a href="/stematlas-demo/Learn/Glossary/#sources">Всички използвани източници</a>
+        <a href="/stematlas-demo/Home/About/">За проекта</a>
+        <a href="/stematlas-demo/Home/Privacy/">Поверителност</a>
+        <p>Схемите са създадени за проекта. Съдържанието е учебно и не представлява медицинска диагноза или съвет.</p>
+            
+    </footer>
+</body>
+</html>
+
+

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 300" stroke-linecap="round" stroke-linejoin="round"><path d="M132 78 H201 V244 H130" stroke="#ff9276" stroke-width="10" fill="none"/>
+<path d="M130 244 H59 V78 H130" stroke="#84bbff" stroke-width="10" fill="none"/>
+<path d="M187 177h28l-14 22Z" fill="#ff9276"/><path d="M45 146h28l-14 -22Z" fill="#84bbff"/>
+<path d="M130 110 Q62 56 99 38 Q115 30 130 49 Q153 22 169 45 Q186 67 130 110" fill="#ff9276"/>
+<rect x="83" y="221" width="94" height="46" rx="12" fill="#75e4cb"/><text x="130" y="250" text-anchor="middle" fill="#123342">Тъкани</text></svg>

@@ -1,0 +1,80 @@
+*{box-sizing:border-box}
+body{margin:auto;padding:0 4%;max-width:1300px;background:#f4f6f3;color:#123342;font:17px/1.55 "Segoe UI",sans-serif}
+header,nav,footer{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+header{justify-content:space-between;padding:22px 0}
+a{color:inherit;text-underline-offset:4px}
+header a,.action{text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+.brand{font-size:24px;color:#006c60}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;padding:0 6%;background:radial-gradient(circle at 74% 50%,#245867,#102e3e 55%);color:white;border-radius:24px}
+.hero>div{padding:42px 0}
+small,figcaption{color:#73e7c9;font-weight:700;letter-spacing:2px}
+h1{font-size:clamp(36px,4.6vw,65px);line-height:1.1;letter-spacing:-.04em;margin:18px 0}
+.hero p{color:#cee0e7;max-width:43ch}
+.action{display:inline-block;background:#73e7c9;color:#103440;padding:12px 20px;border-radius:12px;margin-top:12px}
+figure{margin:0;display:flex;align-items:center;justify-content:center}
+img{width:62%;max-height:430px;object-fit:contain}
+figcaption{border-left:2px solid;padding-left:12px;font-size:24px}
+figcaption span{display:block;color:white;letter-spacing:0;font-size:15px;font-weight:400}
+h2{margin:38px 0 20px;font-size:30px}
+.catalog{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.card{padding:22px;border:1px solid #d7e2de;background:white;border-radius:16px}
+.card:first-child{grid-row:span 2;background:#e5f5ef}
+.card small,summary{color:#006c60}
+h3,.card p{margin:6px 0}
+em,i{font-size:14px;color:#496674}
+summary{cursor:pointer;font-weight:650;padding:10px 0}
+.row{padding:7px 0;border-top:1px solid #c3dbd4}
+.row i{display:block}
+footer{font-size:15px;padding:32px 0;gap:14px}
+footer p{width:100%;margin:0}
+@media(max-width:850px){.catalog,.hero{grid-template-columns:1fr}.hero>div{padding:28px 0 0}img{height:290px}header,nav{gap:12px}nav{font-size:15px}}
+.study h1{font-size:clamp(32px,4vw,52px);margin:22px 0 32px;overflow-wrap:anywhere}
+.study h2{font-size:26px;line-height:1.25}
+.study small{color:#006c60;letter-spacing:1px}
+.study button,.study input,.study select{font:inherit;accent-color:#007565}
+.study button{border:0;cursor:pointer}
+.reading,.tiles{display:grid;gap:18px}
+.reading{grid-template-columns:1.15fr 1fr}
+.reading.no-diagram{grid-template-columns:1fr}
+.tiles{grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr))}
+.paper,.diagram,.result{border:1px solid #d1e0dc;border-radius:18px;padding:clamp(17px,2.6vw,34px);background:white;min-width:0}
+.paper:target{outline:3px solid #008674}
+.paper h2,.result h2{margin:12px 0}
+.tiles a+a{margin-left:18px}
+.reading .paper p{line-height:1.75}
+.diagram,.result{color:white;background:#153b4c}
+.diagram{text-align:center}
+.diagram p{margin:10px 0;color:#dfedf2}
+.drawing{position:relative;width:min(100%,270px);margin:auto}
+.drawing img{width:100%;height:auto;display:block}
+.drawing a{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;width:32px;height:32px;color:white;background:#112c3b;border:2px solid white;border-radius:50%;text-decoration:none;font-weight:bold}
+.drawing a:hover,.drawing .active-marker{background:#73e7c9;color:#123342}
+#annotation{border-top:1px solid #597b8a;padding-top:12px;min-height:120px}
+.filters{display:flex;align-items:end;gap:15px;flex-wrap:wrap;margin-top:20px}
+.filters label{flex:1 1 220px;min-width:0}
+.filters input,.filters select{display:block;width:100%;padding:11px;border:1px solid #819d99;border-radius:9px;color:inherit;background:white}
+.exam{max-width:810px;margin:auto}
+.exam .paper{margin:24px 0}
+legend{font-size:20px;font-weight:650;max-width:100%}
+fieldset label{display:block;cursor:pointer;border-radius:9px;background:#f2f6f5;margin:6px 0;padding:11px}
+fieldset label:has(:checked){background:#c2f1e4}
+.right{color:#006752}
+.wrong,.field-validation-error,.validation-summary-errors{color:#a12c32;font-weight:650}
+@media(max-width:760px){.reading{grid-template-columns:1fr}}
+
+.inline-form{display:inline;margin:0}
+.link-button{background:none;border:0;padding:0;color:inherit;font:inherit;font-weight:600;cursor:pointer}
+.link-button:hover{text-decoration:underline}
+.admin-login{color:#496674}
+.explanation{border-left:3px solid #73e7c9;padding-left:12px;color:#355766}
+
+/* Glossary: sources under a term and the list of sources (/Learn/Glossary#sources). */
+.term-sources{font-size:15px}
+.term-sources a{margin-right:12px}
+.tiles .term-sources a+a{margin-left:0}
+.sources{margin-top:28px}
+.sources ul{padding-left:20px;line-height:1.7}
+.narrow-page{max-width:760px}
+.narrow-page .paper ul{padding-left:20px}
+.action.secondary{background:white;border:1px solid #d1e0dc;margin-left:8px}
