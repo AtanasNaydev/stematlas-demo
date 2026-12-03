@@ -38,6 +38,7 @@ const parts = [...document.querySelectorAll('#list button')].map(button => ({
     systemId: button.dataset.system,
     parentId: button.dataset.parent ?? null,
     color: button.dataset.color || null,
+    opacity: Number(button.dataset.opacity || 1),   // below 1: a see-through layer (skin)
     info: {
         name: button.dataset.name,
         latin: button.dataset.latin ?? '',
@@ -455,6 +456,13 @@ async function start() {
             part.mesh.material = lightMode
                 ? new THREE.MeshLambertMaterial({ side: THREE.DoubleSide })
                 : new THREE.MeshStandardMaterial({ side: THREE.DoubleSide });
+            if (part.opacity < 1) {
+                // Drawn after the solid parts and without hiding them.
+                part.mesh.material.transparent = true;
+                part.mesh.material.opacity = part.opacity;
+                part.mesh.material.depthWrite = false;
+                part.mesh.renderOrder = 1;
+            }
             part.home = part.mesh.position.clone();
             if (part.number) {
                 part.pin = document.createElement('button');
@@ -602,7 +610,9 @@ async function start() {
             1 - 2 * (e.clientY - rect.top) / rect.height);
         raycaster.setFromCamera(pointer, camera);
         const visibleMeshes = parts.filter(p => inScene(p) && p.mesh.visible).map(p => p.mesh);
-        const hit = raycaster.intersectObjects(visibleMeshes)[0];
+        // A see-through layer (skin) is picked only when no solid part is behind it.
+        const hits = raycaster.intersectObjects(visibleMeshes);
+        const hit = hits.find(h => !h.object.material.transparent) ?? hits[0];
         if (hit) select(parts.find(p => p.mesh === hit.object));
     });
 
