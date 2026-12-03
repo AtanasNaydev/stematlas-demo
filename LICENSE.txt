@@ -1126,3 +1126,25 @@ superficial_fibular_nerve_left = Dorsal digital branches of superficial fibular 
 superficial_fibular_nerve_right = Dorsal digital branches of superficial fibular nerve.r+Intermediate dorsal cutaneous nerve of foot.r+Medial dorsal cutaneous nerve of foot.r+Superficial fibular nerve.r
 intercostal_nerves_left = Intercostal nerves.l
 intercostal_nerves_right = Intercostal nerves.r
+
+models/meninges.glb, models/sympathetic.glb, models/skeleton-extra.glb · ТРИ ОТДЕЛНИ ФАЙЛА С ДРУГ ЛИЦЕНЗ. Z-Anatomy – The open source atlas of anatomy – CC-BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International).
+https://creativecommons.org/licenses/by-sa/4.0/
+https://www.z-anatomy.com/ · https://github.com/LluisV/Z-Anatomy (клон PC-Version, Resources/Models/FBX/NervousSystem100.fbx и SkeletalSystem100.fbx)
+Основа на Z-Anatomy: BodyParts3D – The Database Center for Life Science – CC-BY-SA 2.1 Japan (атрибуцията, която Z-Anatomy иска).
+Лицензът CC BY-SA 4.0 (share-alike) важи само за тези три файла и за производни от тях. Останалата част от сайта – кодът, текстовете и другите модели – не е засегната.
+Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите на черепа, шията, гръдния кош, реберната дъга, поясните прешлени и таза, сливане на ганглиите със симпатиковия ствол, премахване на почти нулеви парченца от твърдата обвивка на гръбначния мозък, разтягане на края на ребрените хрущяли 8–10 до ребрата на сайта, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/za-extras.md
+falx_cerebri = Falx cerebri
+tentorium_cerebelli_left = Tentorium cerebelli.l
+tentorium_cerebelli_right = Tentorium cerebelli.r
+spinal_dura_mater = Spinal dura
+sympathetic_trunk_left = Ganglia of sympathetic trunk.l+Sympathetic trunk.l
+sympathetic_trunk_right = Ganglia of sympathetic trunk.r+Sympathetic trunk.r
+sympathetic_nerves_left = Sympathetic nerves.l
+sympathetic_nerves_right = Sympathetic nerves.r
+coccyx = Coccyx
+costal_cartilage_8_left = Costal cartilage of eighth rib.l
+costal_cartilage_8_right = Costal cartilage of eighth rib.r
+costal_cartilage_9_left = Costal cartilage of ninth rib.l
+costal_cartilage_9_right = Costal cartilage of ninth rib.r
+costal_cartilage_10_left = Costal cartilage of tenth rib.l
+costal_cartilage_10_right = Costal cartilage of tenth rib.r
