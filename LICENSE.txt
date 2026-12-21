@@ -1129,11 +1129,11 @@ deep_fibular_nerve_right = Deep fibular nerve.r+Dorsal digital branches of deep 
 intercostal_nerves_left = Intercostal nerves.l
 intercostal_nerves_right = Intercostal nerves.r
 
-models/meninges.glb, models/sympathetic.glb, models/skeleton-extra.glb, models/skeleton-head.glb · ЧЕТИРИ ОТДЕЛНИ ФАЙЛА С ДРУГ ЛИЦЕНЗ. Z-Anatomy – The open source atlas of anatomy – CC-BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International).
+models/meninges.glb, models/sympathetic.glb, models/skeleton-extra.glb, models/skeleton-head.glb, models/thyroid.glb · ПЕТ ОТДЕЛНИ ФАЙЛА С ДРУГ ЛИЦЕНЗ. Z-Anatomy – The open source atlas of anatomy – CC-BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International).
 https://creativecommons.org/licenses/by-sa/4.0/
-https://www.z-anatomy.com/ · https://github.com/LluisV/Z-Anatomy (клон PC-Version, Resources/Models/FBX/NervousSystem100.fbx, SkeletalSystem100.fbx и VisceralSystem100.fbx – от него само надгръклянникът)
+https://www.z-anatomy.com/ · https://github.com/LluisV/Z-Anatomy (клон PC-Version, Resources/Models/FBX/NervousSystem100.fbx, SkeletalSystem100.fbx и VisceralSystem100.fbx – от него надгръклянникът, щитовидната и околощитовидните жлези)
 Основа на Z-Anatomy: BodyParts3D – The Database Center for Life Science – CC-BY-SA 2.1 Japan (атрибуцията, която Z-Anatomy иска).
-Лицензът CC BY-SA 4.0 (share-alike) важи само за тези четири файла и за производни от тях. Останалата част от сайта – кодът, текстовете и другите модели – не е засегната.
+Лицензът CC BY-SA 4.0 (share-alike) важи само за тези пет файла и за производни от тях. Останалата част от сайта – кодът, текстовете и другите модели – не е засегната.
 Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите на черепа, шията, гръдния кош, реберната дъга, поясните прешлени и таза, сливане на ганглиите със симпатиковия ствол, премахване на почти нулеви парченца от твърдата обвивка на гръбначния мозък, разтягане на края на ребрените хрущяли 8–10 до ребрата на сайта, избутване на обвивките извън мозъка, гръбначния мозък и прешлените, преместване на опашната кост извън кръстцовата кост, прибиране на върха на големите крилни хрущяли под кожата, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/za-extras.md
 falx_cerebri = Falx cerebri
 tentorium_cerebelli_left = Tentorium cerebelli.l
@@ -1168,3 +1168,9 @@ lateral_nasal_cartilage_left = Lateral process of nasal septal cartilage.l
 lateral_nasal_cartilage_right = Lateral process of nasal septal cartilage.r
 major_alar_cartilage_left = Major alar cartilage.l
 major_alar_cartilage_right = Major alar cartilage.r
+
+thyroid_gland = Thyroid gland (VisceralSystem100.fbx)
+superior_parathyroid_gland_left = Superior parathyroid gland.l
+superior_parathyroid_gland_right = Superior parathyroid gland.r
+inferior_parathyroid_gland_left = Inferior parathyroid gland.l
+inferior_parathyroid_gland_right = Inferior parathyroid gland.r
