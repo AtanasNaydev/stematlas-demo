@@ -1129,12 +1129,12 @@ deep_fibular_nerve_right = Deep fibular nerve.r+Dorsal digital branches of deep 
 intercostal_nerves_left = Intercostal nerves.l
 intercostal_nerves_right = Intercostal nerves.r
 
-models/meninges.glb, models/sympathetic.glb, models/skeleton-extra.glb, models/skeleton-head.glb, models/thyroid.glb, models/pharynx-mouth.glb, models/pleura.glb · СЕДЕМ ОТДЕЛНИ ФАЙЛА С ДРУГ ЛИЦЕНЗ. Z-Anatomy – The open source atlas of anatomy – CC-BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International).
+models/meninges.glb, models/sympathetic.glb, models/skeleton-extra.glb, models/skeleton-head.glb, models/thyroid.glb, models/pharynx-mouth.glb, models/pleura.glb, models/peritoneum.glb · ОСЕМ ОТДЕЛНИ ФАЙЛА С ДРУГ ЛИЦЕНЗ. Z-Anatomy – The open source atlas of anatomy – CC-BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International).
 https://creativecommons.org/licenses/by-sa/4.0/
-https://www.z-anatomy.com/ · https://github.com/LluisV/Z-Anatomy (клон PC-Version, Resources/Models/FBX/NervousSystem100.fbx, SkeletalSystem100.fbx и VisceralSystem100.fbx – от него надгръклянникът, щитовидната и околощитовидните жлези, гълтачът, мекото небце, слюнчените жлези и каналите, плеврата)
+https://www.z-anatomy.com/ · https://github.com/LluisV/Z-Anatomy (клон PC-Version, Resources/Models/FBX/NervousSystem100.fbx, SkeletalSystem100.fbx и VisceralSystem100.fbx – от него надгръклянникът, щитовидната и околощитовидните жлези, гълтачът, мекото небце, слюнчените жлези и каналите, плеврата, булата и мезоколонът)
 Основа на Z-Anatomy: BodyParts3D – The Database Center for Life Science – CC-BY-SA 2.1 Japan (атрибуцията, която Z-Anatomy иска).
-Лицензът CC BY-SA 4.0 (share-alike) важи само за тези седем файла и за производни от тях. Останалата част от сайта – кодът, текстовете и другите модели – не е засегната.
-Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите на черепа, шията, гръдния кош, реберната дъга, поясните прешлени и таза, сливане на ганглиите със симпатиковия ствол, премахване на почти нулеви парченца от твърдата обвивка на гръбначния мозък, разтягане на края на ребрените хрущяли 8–10 до ребрата на сайта, избутване на обвивките извън мозъка, гръбначния мозък и прешлените, преместване на опашната кост извън кръстцовата кост, прибиране на върха на големите крилни хрущяли под кожата, отрязване на устната кухина от устната част на гълтача, избутване на мекото небце, гълтача и околоушните жлези извън костите и хрущялите, разделяне на плеврата по страни и запазване само на външната повърхност на стенния лист, избутване на плеврата извън белите дробове и встрани от сърцето, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/za-extras.md
+Лицензът CC BY-SA 4.0 (share-alike) важи само за тези осем файла и за производни от тях. Останалата част от сайта – кодът, текстовете и другите модели – не е засегната.
+Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите на черепа, шията, гръдния кош, реберната дъга, поясните прешлени и таза, сливане на ганглиите със симпатиковия ствол, премахване на почти нулеви парченца от твърдата обвивка на гръбначния мозък, разтягане на края на ребрените хрущяли 8–10 до ребрата на сайта, избутване на обвивките извън мозъка, гръбначния мозък и прешлените, преместване на опашната кост извън кръстцовата кост, прибиране на върха на големите крилни хрущяли под кожата, отрязване на устната кухина от устната част на гълтача, избутване на мекото небце, гълтача и околоушните жлези извън костите и хрущялите, разделяне на плеврата по страни и запазване само на външната повърхност на стенния лист, избутване на плеврата извън белите дробове и встрани от сърцето, изместване на голямото було пред червата, избутване на малкото було и мезоколона извън съседните органи, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/za-extras.md
 falx_cerebri = Falx cerebri
 tentorium_cerebelli_left = Tentorium cerebelli.l
 tentorium_cerebelli_right = Tentorium cerebelli.r
@@ -1189,3 +1189,6 @@ submandibular_duct_left = Submandibular duct.l
 submandibular_duct_right = Submandibular duct.r
 parietal_pleura_left = Pleura (VisceralSystem100.fbx; лявата половина, външната повърхност на стенния лист)
 parietal_pleura_right = Pleura (VisceralSystem100.fbx; дясната половина, външната повърхност на стенния лист)
+greater_omentum = Greater omentum (VisceralSystem100.fbx)
+lesser_omentum = Lesser omentum (VisceralSystem100.fbx)
+transverse_mesocolon = Mesocolon (VisceralSystem100.fbx)
