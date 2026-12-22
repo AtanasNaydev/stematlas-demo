@@ -984,6 +984,36 @@ eyebrow_left = FJ2812
 eyebrow_right = FJ2812
 hair_of_head = FJ2813
 
+models/teeth.glb · BodyParts3D 4.0 ISA. Преобразуване на координати и формат, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/teeth.md
+upper_central_incisor_left = FJ1265
+upper_central_incisor_right = FJ1279
+upper_lateral_incisor_left = FJ1266
+upper_lateral_incisor_right = FJ1280
+upper_canine_left = FJ1267
+upper_canine_right = FJ1281
+upper_first_premolar_left = FJ1262
+upper_first_premolar_right = FJ1277
+upper_second_premolar_left = FJ1264
+upper_second_premolar_right = FJ1278
+upper_first_molar_left = FJ1261
+upper_first_molar_right = FJ1276
+upper_second_molar_left = FJ1263
+upper_second_molar_right = FJ1275
+lower_central_incisor_left = FJ1258
+lower_central_incisor_right = FJ1272
+lower_lateral_incisor_left = FJ1259
+lower_lateral_incisor_right = FJ1273
+lower_canine_left = FJ1260
+lower_canine_right = FJ1274
+lower_first_premolar_left = FJ1255
+lower_first_premolar_right = FJ1269
+lower_second_premolar_left = FJ1257
+lower_second_premolar_right = FJ1271
+lower_first_molar_left = FJ1254
+lower_first_molar_right = FJ1268
+lower_second_molar_left = FJ1256
+lower_second_molar_right = FJ1270
+
 models/nerves.glb · ОТДЕЛЕН ФАЙЛ С ДРУГ ЛИЦЕНЗ. BodyParts3D 4.3 (визуализаторът Anatomography), © The Database Center for Life Science (DBCLS), licensed under CC BY-SA 2.1 JP (Creative Commons Attribution-Share Alike 2.1 Japan).
 https://creativecommons.org/licenses/by-sa/2.1/jp/
 https://lifesciencedb.jp/bp3d/info/license/ · https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
