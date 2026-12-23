@@ -1228,7 +1228,7 @@ https://creativecommons.org/licenses/by-sa/4.0/
 https://www.z-anatomy.com/ · https://github.com/LluisV/Z-Anatomy (клон PC-Version, Resources/Models/FBX/Joints100.fbx; NervousSystem100.fbx и SkeletalSystem100.fbx само за напасването)
 Основа на Z-Anatomy: BodyParts3D – The Database Center for Life Science – CC-BY-SA 2.1 Japan (атрибуцията, която Z-Anatomy иска).
 Лицензът CC BY-SA 4.0 (share-alike) важи само за тези два файла и за производни от тях. Останалата част от сайта – кодът, текстовете и другите модели – не е засегната.
-Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите около колянната и тазобедрената става, сливане на дребните връзки на менискусите с тях и на частите на една връзка, избутване извън костите, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/joints.md
+Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите около колянната, тазобедрената и глезенната става и по прешлените, сливане на дребните връзки на менискусите с тях и на частите на една връзка, избутване извън костите, изрязване на частта от междубодилковите връзки, която е в костите, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/joints.md
 medial_meniscus_left = Anterior meniscotibial ligament (Medial meniscus).l+Medial meniscus.l+Posterior meniscotibial ligament (Medial meniscus).l
 medial_meniscus_right = Anterior meniscotibial ligament (Medial meniscus).r+Medial meniscus.r+Posterior meniscotibial ligament (Medial meniscus).r
 lateral_meniscus_left = Anterior meniscotibial ligament (Lateral meniscus).l+Lateral meniscus.l+Posterior meniscotibial ligament (Lateral meniscus).l
@@ -1259,6 +1259,36 @@ pubofemoral_ligament_left = Pubofemoral ligament.l
 pubofemoral_ligament_right = Pubofemoral ligament.r
 ischiofemoral_ligament_left = Ischiofemoral ligament.l
 ischiofemoral_ligament_right = Ischiofemoral ligament.r
+anterior_tibiofibular_ligament_left = Anterior tibiofibular ligament.l
+anterior_tibiofibular_ligament_right = Anterior tibiofibular ligament.r
+posterior_tibiofibular_ligament_left = Posterior tibiofibular ligament.l+Transverse tibiofibular ligament.l
+posterior_tibiofibular_ligament_right = Posterior tibiofibular ligament.r+Transverse tibiofibular ligament.r
+anterior_talofibular_ligament_left = Anterior talofibular ligament.l
+anterior_talofibular_ligament_right = Anterior talofibular ligament.r
+posterior_talofibular_ligament_left = Posterior talofibular ligament.l
+posterior_talofibular_ligament_right = Posterior talofibular ligament.r
+calcaneofibular_ligament_left = Calcaneofibular ligament.l
+calcaneofibular_ligament_right = Calcaneofibular ligament.r
+deltoid_ligament_left = Posterior tibiotalar ligament.l+Tibiocalcaneal ligament.l+Tibionavicular ligament.l
+deltoid_ligament_right = Posterior tibiotalar ligament.r+Tibiocalcaneal ligament.r+Tibionavicular ligament.r
+interosseous_talocalcaneal_ligament_left = Talocalcaneal interosseous ligament.l
+interosseous_talocalcaneal_ligament_right = Talocalcaneal interosseous ligament.r
+lateral_talocalcaneal_ligament_left = Lateral talocalcaneal ligament.l
+lateral_talocalcaneal_ligament_right = Lateral talocalcaneal ligament.r
+medial_talocalcaneal_ligament_left = Medial talocalcaneal ligament.l
+medial_talocalcaneal_ligament_right = Medial talocalcaneal ligament.r
+posterior_talocalcaneal_ligament_left = Posterior talocalcaneal ligament.l
+posterior_talocalcaneal_ligament_right = Posterior talocalcaneal ligament.r
+plantar_calcaneonavicular_ligament_left = Plantar calcaneonavicular ligament.l
+plantar_calcaneonavicular_ligament_right = Plantar calcaneonavicular ligament.r
+anterior_longitudinal_ligament = Anterior longitudinal ligament
+posterior_longitudinal_ligament = Posterior longitudinal ligament
+ligamenta_flava = Ligamenta flava
+interspinous_ligaments = Interspinous ligaments
+supraspinous_ligament = Supraspinous ligament
+nuchal_ligament = Nuchal ligament
+intertransverse_ligaments_left = Intertransverse ligaments.l
+intertransverse_ligaments_right = Intertransverse ligaments.r
 knee_joint_capsule_left = Articular capsule of knee joint.l
 knee_joint_capsule_right = Articular capsule of knee joint.r
 hip_joint_capsule_left = Articular capsule of hip joint.l
