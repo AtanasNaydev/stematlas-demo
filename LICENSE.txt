@@ -1222,3 +1222,44 @@ parietal_pleura_right = Pleura (VisceralSystem100.fbx; дясната полов
 greater_omentum = Greater omentum (VisceralSystem100.fbx)
 lesser_omentum = Lesser omentum (VisceralSystem100.fbx)
 transverse_mesocolon = Mesocolon (VisceralSystem100.fbx)
+
+models/joints.glb, models/joint-capsules.glb · ДВА ОТДЕЛНИ ФАЙЛА С ДРУГ ЛИЦЕНЗ. Z-Anatomy – The open source atlas of anatomy – CC-BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International).
+https://creativecommons.org/licenses/by-sa/4.0/
+https://www.z-anatomy.com/ · https://github.com/LluisV/Z-Anatomy (клон PC-Version, Resources/Models/FBX/Joints100.fbx; NervousSystem100.fbx и SkeletalSystem100.fbx само за напасването)
+Основа на Z-Anatomy: BodyParts3D – The Database Center for Life Science – CC-BY-SA 2.1 Japan (атрибуцията, която Z-Anatomy иска).
+Лицензът CC BY-SA 4.0 (share-alike) важи само за тези два файла и за производни от тях. Останалата част от сайта – кодът, текстовете и другите модели – не е засегната.
+Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите около колянната и тазобедрената става, сливане на дребните връзки на менискусите с тях и на частите на една връзка, избутване извън костите, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/joints.md
+medial_meniscus_left = Anterior meniscotibial ligament (Medial meniscus).l+Medial meniscus.l+Posterior meniscotibial ligament (Medial meniscus).l
+medial_meniscus_right = Anterior meniscotibial ligament (Medial meniscus).r+Medial meniscus.r+Posterior meniscotibial ligament (Medial meniscus).r
+lateral_meniscus_left = Anterior meniscotibial ligament (Lateral meniscus).l+Lateral meniscus.l+Posterior meniscotibial ligament (Lateral meniscus).l
+lateral_meniscus_right = Anterior meniscotibial ligament (Lateral meniscus).r+Lateral meniscus.r+Posterior meniscotibial ligament (Lateral meniscus).r
+anterior_cruciate_ligament_left = Anterior cruciate ligament.l
+anterior_cruciate_ligament_right = Anterior cruciate ligament.r
+posterior_cruciate_ligament_left = Posterior cruciate ligament.l
+posterior_cruciate_ligament_right = Posterior cruciate ligament.r
+tibial_collateral_ligament_left = Deep part of tibial collateral ligament.l+Superficial part of tibial collateral ligament.l
+tibial_collateral_ligament_right = Deep part of tibial collateral ligament.r+Superficial part of tibial collateral ligament.r
+fibular_collateral_ligament_left = Fibular collateral ligament.l
+fibular_collateral_ligament_right = Fibular collateral ligament.r
+transverse_ligament_of_knee_left = Transverse ligament of knee.l
+transverse_ligament_of_knee_right = Transverse ligament of knee.r
+oblique_popliteal_ligament_left = Oblique popliteal ligament.l
+oblique_popliteal_ligament_right = Oblique popliteal ligament.r
+arcuate_popliteal_ligament_left = Arcuate popliteal ligament.l
+arcuate_popliteal_ligament_right = Arcuate popliteal ligament.r
+acetabular_labrum_left = Acetabular labrum.l
+acetabular_labrum_right = Acetabular labrum.r
+transverse_acetabular_ligament_left = Transverse acetabular ligament.l
+transverse_acetabular_ligament_right = Transverse acetabular ligament.r
+ligament_of_head_of_femur_left = Ligament of head of femur.l
+ligament_of_head_of_femur_right = Ligament of head of femur.r
+iliofemoral_ligament_left = Descending part of iliofemoral ligament.l+Transverse part of iliofemoral ligament.l
+iliofemoral_ligament_right = Descending part of iliofemoral ligament.r+Transverse part of iliofemoral ligament.r
+pubofemoral_ligament_left = Pubofemoral ligament.l
+pubofemoral_ligament_right = Pubofemoral ligament.r
+ischiofemoral_ligament_left = Ischiofemoral ligament.l
+ischiofemoral_ligament_right = Ischiofemoral ligament.r
+knee_joint_capsule_left = Articular capsule of knee joint.l
+knee_joint_capsule_right = Articular capsule of knee joint.r
+hip_joint_capsule_left = Articular capsule of hip joint.l
+hip_joint_capsule_right = Articular capsule of hip joint.r
