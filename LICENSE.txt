@@ -1228,7 +1228,7 @@ https://creativecommons.org/licenses/by-sa/4.0/
 https://www.z-anatomy.com/ · https://github.com/LluisV/Z-Anatomy (клон PC-Version, Resources/Models/FBX/Joints100.fbx; NervousSystem100.fbx и SkeletalSystem100.fbx само за напасването)
 Основа на Z-Anatomy: BodyParts3D – The Database Center for Life Science – CC-BY-SA 2.1 Japan (атрибуцията, която Z-Anatomy иска).
 Лицензът CC BY-SA 4.0 (share-alike) важи само за тези два файла и за производни от тях. Останалата част от сайта – кодът, текстовете и другите модели – не е засегната.
-Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите около ставите, по прешлените и по ребрата, сливане на дребните връзки на менискусите с тях, на частите на една връзка и на дребните връзки между китковите кости, между костите на стъпалото и на ребрата, заместване на седем леви връзки на ръката с огледалния образ на десните („mirrored“), избутване извън костите, изрязване на частта от междубодилковите връзки и от външните междуребрени мембрани, която е в костите, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/joints.md
+Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите около ставите, по прешлените и по ребрата, сливане на дребните връзки на менискусите с тях, на частите на една връзка и на дребните връзки между китковите кости, между костите на стъпалото и на ребрата, заместване на седем леви връзки на ръката с огледалния образ на десните („mirrored“), преместване на страничната щитовидно-подезична връзка на мястото ѝ, поправяне на имената на два обекта на гръкляна („Quadrangular membrane“ е щитовидно-подезичната мембрана, „Cricopharyngeal ligament“ – еластичният конус), избутване извън костите и хрущялите, изрязване на частта от междубодилковите връзки и от външните междуребрени мембрани, която е в костите, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/joints.md
 medial_meniscus_left = Anterior meniscotibial ligament (Medial meniscus).l+Medial meniscus.l+Posterior meniscotibial ligament (Medial meniscus).l
 medial_meniscus_right = Anterior meniscotibial ligament (Medial meniscus).r+Medial meniscus.r+Posterior meniscotibial ligament (Medial meniscus).r
 lateral_meniscus_left = Anterior meniscotibial ligament (Lateral meniscus).l+Lateral meniscus.l+Posterior meniscotibial ligament (Lateral meniscus).l
@@ -1452,6 +1452,24 @@ sphenomandibular_ligament_left = Sphenomandibular ligament.l
 sphenomandibular_ligament_right = Sphenomandibular ligament.r
 stylomandibular_ligament_left = Stylomandibular ligament.l
 stylomandibular_ligament_right = Stylomandibular ligament.r
+interosseous_membrane_of_leg_left = Interosseous membrane of leg.l
+interosseous_membrane_of_leg_right = Interosseous membrane of leg.r
+anterior_ligament_of_fibular_head_left = Anterior ligament of fibular head.l
+anterior_ligament_of_fibular_head_right = Anterior ligament of fibular head.r
+posterior_ligament_of_fibular_head_left = Posterior ligament of fibular head.l
+posterior_ligament_of_fibular_head_right = Posterior ligament of fibular head.r
+stylohyoid_ligament_left = Stylohyoid ligament.l
+stylohyoid_ligament_right = Stylohyoid ligament.r
+pterygospinous_ligament_left = Pterygospinous ligament.l
+pterygospinous_ligament_right = Pterygospinous ligament.r
+thyrohyoid_membrane_left = Quadrangular membrane.l
+thyrohyoid_membrane_right = Quadrangular membrane.r
+median_thyrohyoid_ligament = Median thyrohyoid ligament
+lateral_thyrohyoid_ligament_left = Lateral thyrohyoid ligament.l
+lateral_thyrohyoid_ligament_right = Lateral thyrohyoid ligament.r
+median_cricothyroid_ligament = Median cricothyroid ligament
+conus_elasticus_left = Cricopharyngeal ligament.l
+conus_elasticus_right = Cricopharyngeal ligament.r
 knee_joint_capsule_left = Articular capsule of knee joint.l
 knee_joint_capsule_right = Articular capsule of knee joint.r
 hip_joint_capsule_left = Articular capsule of hip joint.l
@@ -1476,3 +1494,5 @@ interphalangeal_joint_capsules_of_foot_left = Articular capsule of interphalange
 interphalangeal_joint_capsules_of_foot_right = Articular capsule of interphalangeal joint of great toe.r+Articular capsules of distal interphalangeal joints of foot.r+Articular capsules of proximal interphalangeal joints of foot.r
 temporomandibular_joint_capsule_left = Articular capsule of temporomandibular joint.l
 temporomandibular_joint_capsule_right = Articular capsule of temporomandibular joint.r
+superior_tibiofibular_joint_capsule_left = Articular capsule of superior tibiofibular joint.l
+superior_tibiofibular_joint_capsule_right = Articular capsule of superior tibiofibular joint.r
