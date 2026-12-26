@@ -1228,7 +1228,7 @@ https://creativecommons.org/licenses/by-sa/4.0/
 https://www.z-anatomy.com/ · https://github.com/LluisV/Z-Anatomy (клон PC-Version, Resources/Models/FBX/Joints100.fbx; NervousSystem100.fbx и SkeletalSystem100.fbx само за напасването)
 Основа на Z-Anatomy: BodyParts3D – The Database Center for Life Science – CC-BY-SA 2.1 Japan (атрибуцията, която Z-Anatomy иска).
 Лицензът CC BY-SA 4.0 (share-alike) важи само за тези два файла и за производни от тях. Останалата част от сайта – кодът, текстовете и другите модели – не е засегната.
-Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите около ставите, по прешлените и по ребрата, сливане на дребните връзки на менискусите с тях, на частите на една връзка и на дребните връзки между китковите кости, между костите на стъпалото и на ребрата, заместване на седем леви връзки на ръката с огледалния образ на десните („mirrored“), преместване на страничната щитовидно-подезична връзка на мястото ѝ, поправяне на имената на два обекта на гръкляна („Quadrangular membrane“ е щитовидно-подезичната мембрана, „Cricopharyngeal ligament“ – еластичният конус), избутване извън костите и хрущялите, изрязване на частта от междубодилковите връзки и от външните междуребрени мембрани, която е в костите, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/joints.md
+Промени: преобразуване от FBX в glTF, мащаб и преместване към тялото на сайта, напасване по костите около ставите, по прешлените и по ребрата, сливане на дребните връзки на менискусите с тях, на частите на една връзка и на дребните връзки между китковите кости, между костите на стъпалото и на ребрата, заместване на седем леви връзки на ръката с огледалния образ на десните („mirrored“), преместване на страничната щитовидно-подезична връзка на мястото ѝ, поправяне на имената на два обекта на гръкляна („Quadrangular membrane“ е щитовидно-подезичната мембрана, „Cricopharyngeal ligament“ – еластичният конус), преместване на мастното тяло под капачката с около 4 mm, поправяне на името на примката около шийката на бедрената кост („Frenula capsulae“ е кръговата зона), избутване извън костите и хрущялите, изрязване на частта от междубодилковите връзки и от външните междуребрени мембрани, която е в костите, опростяване на мрежите, квантуване на нормалите. Подробно: docs/assets/joints.md
 medial_meniscus_left = Anterior meniscotibial ligament (Medial meniscus).l+Medial meniscus.l+Posterior meniscotibial ligament (Medial meniscus).l
 medial_meniscus_right = Anterior meniscotibial ligament (Medial meniscus).r+Medial meniscus.r+Posterior meniscotibial ligament (Medial meniscus).r
 lateral_meniscus_left = Anterior meniscotibial ligament (Lateral meniscus).l+Lateral meniscus.l+Posterior meniscotibial ligament (Lateral meniscus).l
@@ -1247,6 +1247,12 @@ oblique_popliteal_ligament_left = Oblique popliteal ligament.l
 oblique_popliteal_ligament_right = Oblique popliteal ligament.r
 arcuate_popliteal_ligament_left = Arcuate popliteal ligament.l
 arcuate_popliteal_ligament_right = Arcuate popliteal ligament.r
+popliteofibular_ligament_left = Popliteofibular ligament.l
+popliteofibular_ligament_right = Popliteofibular ligament.r
+meniscopatellar_ligaments_left = Meniscopatellar ligament.l
+meniscopatellar_ligaments_right = Meniscopatellar ligament.r
+infrapatellar_fat_pad_left = Infrapatellar fat pad.l
+infrapatellar_fat_pad_right = Infrapatellar fat pad.r
 acetabular_labrum_left = Acetabular labrum.l
 acetabular_labrum_right = Acetabular labrum.r
 transverse_acetabular_ligament_left = Transverse acetabular ligament.l
@@ -1259,6 +1265,8 @@ pubofemoral_ligament_left = Pubofemoral ligament.l
 pubofemoral_ligament_right = Pubofemoral ligament.r
 ischiofemoral_ligament_left = Ischiofemoral ligament.l
 ischiofemoral_ligament_right = Ischiofemoral ligament.r
+zona_orbicularis_left = Frenula capsulae.l
+zona_orbicularis_right = Frenula capsulae.r
 anterior_tibiofibular_ligament_left = Anterior tibiofibular ligament.l
 anterior_tibiofibular_ligament_right = Anterior tibiofibular ligament.r
 posterior_tibiofibular_ligament_left = Posterior tibiofibular ligament.l+Transverse tibiofibular ligament.l
